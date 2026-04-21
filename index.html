@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resto Tabi3a - Premium Dining in Ait Melloul</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        .heading { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-green-900 via-emerald-800 to-amber-900 min-h-screen text-white overflow-x-hidden">
+    <!-- 3D Floating Navbar -->
+    <nav class="fixed top-6 left-1/2 -translate-x-1/2 w-[95vw] max-w-4xl z-50 bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl shadow-[0_25px_50px_-12px_rgba(0,0,0,0.25)] hover:shadow-[0_35px_60px_-12px_rgba(0,0,0,0.35)] hover:scale-[1.02] transition-all duration-500 px-6 py-4">
+        <div class="flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-3 group">
+                <img src="./logo.png" alt="Resto Tabi3a Logo" class="h-12 w-auto rounded-xl group-hover:scale-105 transition-transform">
+                <span class="heading text-2xl font-bold bg-gradient-to-r from-emerald-300 to-amber-400 bg-clip-text text-transparent">Tabi3a</span>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#menu" class="text-lg font-medium text-white/90 hover:text-amber-400 transition-colors px-3 py-2 rounded-xl hover:bg-white/10">Menu</a>
+                <a href="#contact" class="text-lg font-medium text-white/90 hover:text-amber-400 transition-colors px-3 py-2 rounded-xl hover:bg-white/10">Visit Us</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white/90 hover:text-amber-400 transition-colors p-2 rounded-xl hover:bg-white/10">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden mt-4 pt-4 border-t border-white/20 space-y-2">
+            <a href="#menu" class="block w-full text-left px-4 py-3 text-lg font-medium text-white/90 hover:text-amber-400 hover:bg-white/10 rounded-2xl transition-all">Menu</a>
+            <a href="#contact" class="block w-full text-left px-4 py-3 text-lg font-medium text-white/90 hover:text-amber-400 hover:bg-white/10 rounded-2xl transition-all">Visit Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('./interior1.PNG');"></div>
+        <div class="absolute inset-0 bg-black/50"></div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <h1 class="heading text-5xl md:text-7xl lg:text-9xl font-bold mb-8 bg-gradient-to-r from-emerald-300 to-amber-400 bg-clip-text text-transparent drop-shadow-2xl">
+                Resto Tabi3a
+            </h1>
+            <p class="text-xl md:text-2xl lg:text-3xl font-light mb-12 max-w-2xl mx-auto leading-relaxed">
+                Indulge in organic, premium dining nestled in the heart of Ait Melloul. Nature-inspired flavors in a warm, luxurious ambiance.
+            </p>
+            <a href="#menu" class="inline-block bg-gradient-to-r from-emerald-500 to-amber-500 hover:from-emerald-600 hover:to-amber-600 text-white font-medium py-4 px-12 rounded-full text-lg md:text-xl shadow-2xl hover:shadow-emerald-500/25 hover:scale-105 transition-all duration-300">
+                View Menu
+            </a>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-8 h-8 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Final Menu Section with Exact Images -->
+    <section id="menu" class="py-32 bg-gradient-to-b from-emerald-800/50 to-amber-900/50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-24">
+                <h2 class="heading text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-emerald-300 to-amber-400 bg-clip-text text-transparent">
+                    Our Menu
+                </h2>
+                <p class="text-xl md:text-2xl font-light max-w-2xl mx-auto">
+                    Discover our premium selection of dishes and drinks, crafted with organic ingredients.
+                </p>
+            </div>
+            
+            <!-- Tab Buttons -->
+            <div class="flex justify-center mb-16 space-x-4">
+                <button onclick="toggleMenu('food')" class="menu-tab-btn bg-amber-500 text-white px-12 py-4 rounded-3xl font-semibold text-xl shadow-2xl hover:shadow-amber-500/50 transition-all backdrop-blur-lg border border-white/20 active-tab">Nos Plats</button>
+                <button onclick="toggleMenu('drinks')" class="menu-tab-btn bg-transparent border-2 border-white/20 text-emerald-100 px-12 py-4 rounded-3xl font-semibold text-xl hover:bg-amber-400 hover:text-white transition-all backdrop-blur-lg">Nos Boissons</button>
+            </div>
+
+            <!-- Food Grid -->
+            <div id="food-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Tajine Viande.jpg" alt="Tajine Viande" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Tajine Viande</h3>
+                    <div class="text-3xl font-black text-amber-400">35 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Tajine Poulet.jpeg" alt="Tajine Poulet" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Tajine Poulet</h3>
+                    <div class="text-3xl font-black text-amber-400">40 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Tajine Kefta.jpg" alt="Tajine Kefta" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Tajine Kefta</h3>
+                    <div class="text-3xl font-black text-amber-400">45 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Brochettes (Grillades).jpg" alt="Brochettes" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Brochettes</h3>
+                    <div class="text-3xl font-black text-amber-400">50 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Mixte Grillades.jpg" alt="Mixte Grillades" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Mixte Grillades</h3>
+                    <div class="text-3xl font-black text-amber-400">60 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Petit Déjeuner Beldi.jpg" alt="Petit Déjeuner Beldi" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Petit Déjeuner Beldi</h3>
+                    <div class="text-3xl font-black text-amber-400">25 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Petit Déjeuner Prestige.jpg" alt="Petit Déjeuner Prestige" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Petit Déjeuner Prestige</h3>
+                    <div class="text-3xl font-black text-amber-400">35 DH</div>
+                </div>
+            </div>
+
+            <!-- Drinks Grid -->
+            <div id="drinks-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8 max-w-6xl mx-auto hidden">
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Jus d'Orange.jpg" alt="Jus d'Orange" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Jus d'Orange</h3>
+                    <div class="text-3xl font-black text-amber-400">15 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Panaché.jpg" alt="Panaché" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Panaché</h3>
+                    <div class="text-3xl font-black text-amber-400">18 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Thé à la Menthe.jpg" alt="Thé à la Menthe" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Thé à la Menthe</h3>
+                    <div class="text-3xl font-black text-amber-400">12 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Café Noir.png" alt="Café Noir" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Café Noir</h3>
+                    <div class="text-3xl font-black text-amber-400">10 DH</div>
+                </div>
+                <div class="group bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl p-6 hover:scale-105 hover:shadow-xl hover:shadow-emerald-500/25 transition-all duration-500 overflow-hidden">
+                    <img src="./Soda (CocaPepsi).jpg" alt="Soda (Coca/Pepsi)" class="w-full aspect-video object-cover rounded-2xl mb-4">
+                    <h3 class="heading text-2xl font-bold mb-3 text-emerald-100">Soda (Coca/Pepsi)</h3>
+                    <div class="text-3xl font-black text-amber-400">15 DH</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <script>
+        function toggleMenu(category) {
+            const foodGrid = document.getElementById('food-grid');
+            const drinksGrid = document.getElementById('drinks-grid');
+            const platsBtn = document.querySelector('button[onclick="toggleMenu(\'food\')"]');
+            const boissonsBtn = document.querySelector('button[onclick="toggleMenu(\'drinks\')"]');
+
+            if (category === 'food') {
+                foodGrid.classList.remove('hidden');
+                drinksGrid.classList.add('hidden');
+                platsBtn.classList.add('bg-amber-500', 'text-white');
+                platsBtn.classList.remove('bg-transparent', 'border-2', 'border-white/20');
+                boissonsBtn.classList.remove('bg-amber-500', 'text-white');
+                boissonsBtn.classList.add('bg-transparent', 'border-2', 'border-white/20', 'text-emerald-100');
+            } else {
+                drinksGrid.classList.remove('hidden');
+                foodGrid.classList.add('hidden');
+                boissonsBtn.classList.add('bg-amber-500', 'text-white');
+                boissonsBtn.classList.remove('bg-transparent', 'border-2', 'border-white/20', 'text-emerald-100');
+                platsBtn.classList.remove('bg-amber-500', 'text-white');
+                platsBtn.classList.add('bg-transparent', 'border-2', 'border-white/20', 'text-emerald-100');
+            }
+        }
+
+        // Mobile Navbar Toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <!-- Redesigned Visit Us Section -->
+    <section id="contact" class="py-24 bg-gradient-to-t from-emerald-900/80 to-transparent">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="heading text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-emerald-300 via-amber-400 to-emerald-300 bg-clip-text text-transparent drop-shadow-2xl">
+                    Visit Us
+                </h2>
+                <p class="text-xl md:text-2xl font-light max-w-3xl mx-auto opacity-90">
+                    Come experience authentic Moroccan flavors in the heart of Ait Melloul
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+                <!-- Left Column - Contact Info -->
+                <div class="space-y-8 md:order-2">
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4 p-6 bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl hover:bg-white/10 transition-all">
+                            <svg class="w-12 h-12 text-emerald-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="heading text-2xl font-bold mb-2 text-emerald-100">Call Us</h4>
+                                <a href="tel:+212664295287" class="text-3xl font-black text-amber-400 hover:text-amber-300 transition-colors block">+212 664-295287</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4 p-6 bg-white/5 backdrop-blur-lg border border-white/10 rounded-3xl hover:bg-white/10 transition-all">
+                            <svg class="w-12 h-12 text-emerald-400 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <div>
+                                <h4 class="heading text-2xl font-bold mb-2 text-emerald-100">Location</h4>
+                                <a href="https://maps.app.goo.gl/bPSbDSzdw9V4jfWA7" target="_blank" rel="noopener" class="text-xl font-semibold text-white hover:text-amber-400 transition-colors">Ait Melloul, Morocco</a>
+                                <p class="text-emerald-200 mt-2 opacity-80">Open daily 8AM - 11PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column - Map Frame -->
+                <div class="md:order-1">
+                    <div class="bg-white/90 backdrop-blur-xl border border-emerald-500/20 shadow-2xl rounded-3xl p-1 hover:shadow-emerald-500/30 hover:scale-[1.02] transition-all duration-500 overflow-hidden group">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6538.139515697!2d-9.652!3d30.35!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsMjEnMDguMiJOIDLCsDA5JzE1LjIiVw!5e0!3m2!1sen!2sma!4v1731336841708!5m2!1sen!2sma" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="w-full h-[400px] md:h-[500px] rounded-2xl object-cover group-hover:scale-[1.01] transition-transform duration-500">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-20 pt-12 border-t border-white/10 text-center">
+                <p class="text-lg md:text-xl text-emerald-200 opacity-80 font-medium">
+                    © 2024 Resto Tabi3a. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Floating Social Buttons -->
+    <div class="fixed bottom-8 right-8 space-y-4 z-50 flex flex-col filter drop-shadow-2xl md:flex-col">
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/212664295287" target="_blank" rel="noopener" class="group relative w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center text-white text-xl font-bold shadow-2xl hover:scale-110 hover:shadow-emerald-500/50 transition-all duration-300 animate-pulse hover:animate-none">
+            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c.002 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.004c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.886 5.488"/>
+            </svg>
+            <span class="absolute -top-12 right-20 bg-gray-900 text-white px-3 py-1 rounded-full text-xs opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-lg">WhatsApp</span>
+        </a>
+
+        <!-- Instagram Button -->
+        <a href="https://www.instagram.com/resto_tabi3a" target="_blank" rel="noopener" class="group relative w-16 h-16 bg-gradient-to-r from-pink-500 via-purple-500 to-orange-500 rounded-full flex items-center justify-center text-white shadow-2xl hover:scale-110 hover:shadow-pink-500/50 transition-all duration-300">
+            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.921.146-6.462 2.105-6.608 6.608-.057 1.28-.072 1.689-.072 4.948 0 3.259.014 3.668.072 4.948.146 4.921 2.105 6.462 6.608 6.608 1.28.057 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.921-.146 6.462-2.105 6.608-6.608.057-1.28.072-1.689.072-4.948 0-3.259-.014-3.667-.072-4.947-.146-4.921-2.105-6.462-6.608-6.608-1.28-.057-1.689-.072-4.948-.072zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.44-.645 1.44-1.44c0-.796-.645-1.44-1.44-1.44z"/>
+            </svg>
+            <span class="absolute -top-12 right-20 bg-gray-900 text-white px-3 py-1 rounded-full text-xs opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-lg">Instagram</span>
+        </a>
+    </div>
+
+</body>
+</html>
